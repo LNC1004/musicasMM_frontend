@@ -1,5 +1,5 @@
 const urlBackend = "http://localhost:3000"
-const listaMusicas = document.getElementById("listaMusicas")
+const listaMusicas = document.getElementById("listasMusicas")
 
 async function buscarMusica(){
     const resposta = await fetch(urlBackend)
